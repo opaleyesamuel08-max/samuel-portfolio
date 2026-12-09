@@ -1,6 +1,11 @@
 # Samuel Opaleye · Frontend Portfolio
 
-A React and Vite portfolio for frontend internships and junior developer roles. It includes selected work, an AgroConnect case study and three frontend experiments.
+A React and Vite portfolio for frontend internships and junior developer roles. It includes case studies for AgroConnect and Financial Tracker alongside three frontend experiments.
+
+## Selected work
+
+- AgroConnect is a frontend marketplace demonstration with a case study about buyer and merchant workflows.
+- [Financial Tracker](https://financial-tracker-tau-murex.vercel.app/) is a browser-based personal ledger for income, expenses, and budgets in Nigerian naira. Its case study covers React state, LocalStorage, monthly summaries, and CSV export. The desktop and mobile WebP files in `public/projects/` are screenshots of the deployed app’s built-in demo, captured at 1440 × 1000 and 390 × 844 with sample transactions.
 
 ## Local development
 

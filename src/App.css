@@ -45,8 +45,9 @@ h2 { font-size: clamp(2.45rem, 5.7vw, 5.8rem); }
 #work, .about, #skills { border-top: 1px solid var(--line); }
 .work-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(.85rem, 2vw, 1.5rem); }
 .project { --ink: #202320; --accent: #243bc4; grid-column: span 1; color: var(--ink); padding: clamp(1rem, 3vw, 2.6rem); border-radius: .7rem; border: 1px solid #20232030; }
-.project.sage { grid-column: 1 / -1; background: var(--sage); display: grid; grid-template-columns: 1fr 1.12fr; gap: 1rem clamp(1rem, 3vw, 3rem); align-items: center; }
-.project.yellow { background: var(--yellow); }
+.project:is(.sage, .yellow) { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr); gap: 1rem clamp(1rem, 3vw, 3rem); align-items: center; }
+.project.sage { background: var(--sage); }
+.project.yellow { background: var(--yellow); grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); }
 .project.peach { background: var(--peach); }
 .project h3 { font-family: var(--display); font-size: clamp(1.65rem, 4vw, 3.75rem); line-height: 1.1; letter-spacing: -.045em; margin-block: .5rem .9rem; overflow-wrap: anywhere; }
 .project-note { font-size: .88rem; margin-top: .7rem; }
@@ -67,6 +68,7 @@ h2 { font-size: clamp(2.45rem, 5.7vw, 5.8rem); }
 .device-frame img { width: 100%; }
 .device-frame.tablet { max-width: 440px; }
 .device-frame.mobile { max-width: 250px; }
+.preview-caption { margin-top: .5rem; font-size: .8rem; }
 .about { display: grid; grid-template-columns: 1.45fr 1fr; align-items: end; gap: clamp(1.25rem, 6vw, 6rem); }
 .about-copy { max-width: 60ch; color: var(--muted); }
 .about-copy p + p { margin-top: 1rem; }
@@ -167,7 +169,7 @@ select, .field input, .field textarea { min-height: 44px; background: var(--pape
   .hero { min-height: auto; }
   h1 { font-size: clamp(2.55rem, 9.3vw, 4.65rem); }
   .hero-figure { width: min(95%, 470px); margin: .5rem auto 0; }
-  .project.sage { grid-template-columns: minmax(0, 1fr); }
+  .project:is(.sage, .yellow) { grid-template-columns: minmax(0, 1fr); }
   .project-art, .project-preview, .project-links { grid-column: 1; grid-row: auto; }
   .skill-grid { grid-template-columns: 1fr; }
   .education { row-gap: 1.3rem; }
@@ -183,7 +185,7 @@ select, .field input, .field textarea { min-height: 44px; background: var(--pape
   .header, .skip-link, .hero-figure, .hero .button-row, .project-art, .project-preview, .project-links, .lab-section, .contact form, .print-control, .footer > .text-link { display: none; }
   .wrap { width: 100%; }
   .section, .hero { min-height: 0; padding-block: .65rem; }
-  .hero, .contact-grid, .project.sage { display: block; }
+  .hero, .contact-grid, .project:is(.sage, .yellow) { display: block; }
   h1, h2 { font-size: 28pt; }
   .section-head { margin-bottom: .6rem; }
   .project, .skill-card, .resume, .timeline li { break-inside: avoid; }

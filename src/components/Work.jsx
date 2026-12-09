@@ -20,6 +20,7 @@ function ProjectPreview({ project }) {
           <figure className={'device-frame ' + selected}>
             <img loading="lazy" decoding="async" src={import.meta.env.BASE_URL + project.screenshots[selected]} alt={project.name + ' ' + selected + ' screenshot'} />
           </figure>
+          {project.screenshotCaption && <p className="preview-caption">{project.screenshotCaption}</p>}
         </div>
       ) : project.id === 'agroconnect' && (
         <figure className="project-art">
@@ -28,7 +29,7 @@ function ProjectPreview({ project }) {
         </figure>
       )}
       <div className="project-links">
-        {project.live && <a className="button primary" href={project.live}>View Live Project <span aria-hidden="true">↗</span></a>}
+        {project.live && <a className="button primary" href={project.live} target={project.liveNewTab ? '_blank' : undefined} rel={project.liveNewTab ? 'noopener noreferrer' : undefined} aria-label={project.liveNewTab ? 'View Live Project (opens in a new tab)' : undefined}>View Live Project <span aria-hidden="true">↗</span></a>}
         {project.source && <a className="button outline" href={project.source}>View Source Code <span aria-hidden="true">↗</span></a>}
         {project.caseStudy && <a className="text-link" href={'#case-' + project.id} onClick={() => { document.getElementById('case-' + project.id).open = true }}>Read Case Study <span aria-hidden="true">↓</span></a>}
       </div>
