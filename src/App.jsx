@@ -22,7 +22,7 @@ function savedTheme() {
 }
 
 function Logo() {
-  return <a href="#home" className="logo" aria-label="Opaleye Samuel, home">OS<span>.</span></a>
+  return <a href="#home" className="logo" aria-label={profile.name + ", home"}>SO<span>.</span></a>
 }
 
 function Header({ theme, setTheme }) {
@@ -71,7 +71,7 @@ function Header({ theme, setTheme }) {
       }
     }}>
       <div className="wrap header-inner">
-        <div className="brand"><Logo /><span>Opaleye Samuel<small>Frontend developer</small></span></div>
+        <div className="brand"><Logo /><span>{profile.name}<small>Frontend developer</small></span></div>
         <nav id="main-nav" className={expanded ? 'nav open' : 'nav'} aria-label="Main navigation">
           {sections.map(([id, title]) => <a key={id} href={'#' + id} onClick={(event) => follow(event, id)} aria-current={active === id ? 'location' : undefined}>{title}</a>)}
         </nav>
@@ -103,8 +103,8 @@ function Hero() {
         <a className="text-link hero-github" href={profile.github}>GitHub <span aria-hidden="true">↗</span></a>
       </div>
       <figure className="hero-figure">
-        <img width="540" height="480" src={asset(profile.portrait || 'studio.svg')} alt={profile.portrait ? 'Portrait of Opaleye Samuel' : ''} />
-        <figcaption><span>{profile.portrait ? 'Opaleye Samuel' : 'The developer studio'}</span><span aria-hidden="true">✳</span></figcaption>
+        <img width="540" height="480" src={asset(profile.portrait || 'studio.svg')} alt={profile.portrait ? 'Portrait of ' + profile.name : ''} />
+        <figcaption><span>{profile.portrait ? profile.name : 'The developer studio'}</span><span aria-hidden="true">✳</span></figcaption>
       </figure>
     </section>
   )
@@ -203,7 +203,7 @@ export default function App() {
         <Education />
         <Contact />
       </main>
-      <footer className="footer wrap"><Logo /><p>Opaleye Samuel · Frontend developer</p><a className="text-link" href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
+      <footer className="footer wrap"><Logo /><p>{profile.name} · Frontend developer</p><a className="text-link" href="#home">Back to top <span aria-hidden="true">↑</span></a></footer>
     </>
   )
 }

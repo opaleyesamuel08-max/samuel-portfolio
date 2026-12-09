@@ -1,4 +1,4 @@
-# Opaleye Samuel · Frontend Portfolio
+# Samuel Opaleye · Frontend Portfolio
 
 A React and Vite portfolio for frontend internships and junior developer roles. It includes selected work, an AgroConnect case study and three frontend experiments.
 
@@ -38,7 +38,7 @@ The product playground uses CSS container queries for simulated device widths, a
 
 - Edit `src/data/profile.js` to change the introduction, timeline, GitHub URL, email or LinkedIn. Leave optional fields empty until you have the real values.
 - Put a portrait in `public/` and set `portrait` to its relative path, such as `portrait.webp`. The portrait replaces the hero illustration.
-- Put the actual CV PDF in `public/` and set `cv` to its relative path, such as `opaleye-samuel-cv.pdf`. This enables both download buttons. The résumé area also offers a printable portfolio layout.
+- Put the actual CV PDF in `public/` and set `cv` to its relative path, such as `samuel-opaleye-cv.pdf`. This enables both download buttons. The résumé area also offers a printable portfolio layout.
 - Edit `src/data/projects.js` when project details have been reviewed. Put real screenshots in `public/projects/` and set the relevant `screenshots` keys (`desktop`, `tablet`, `mobile`). Use values such as `projects/agroconnect-mobile.webp`. Include only available sizes. A selector appears when multiple sizes are supplied.
 - Add reviewed links and case-study entries with `live`, `source` and `caseStudy`. A case study is an array of heading and paragraph pairs. Use `src/data/skills.js` to update the toolkit.
 
