@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 480" fill="none">
+<defs><pattern id="dots" width="19" height="19" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#243BC4" opacity=".36"/></pattern></defs>
+<rect width="540" height="480" fill="#DFE5FC"/><rect width="540" height="480" fill="url(#dots)"/>
+<circle cx="271" cy="244" r="163" stroke="#243BC4" stroke-dasharray="5 7" opacity=".65"/>
+<circle cx="271" cy="244" r="127" stroke="#243BC4" opacity=".24"/>
+<path d="M36 76V36h40m388 0h40v40M36 404v40h40m388 0h40v-40" stroke="#243BC4" stroke-width="1.5"/>
+<g transform="rotate(-9 255 230)" stroke="#202320" stroke-width="2.5">
+<rect x="101" y="124" width="311" height="211" rx="13" fill="#243BC4"/>
+<rect x="92" y="114" width="311" height="211" rx="13" fill="#F5F2E9"/>
+<path d="M93 155h309"/><circle cx="114" cy="135" r="4" fill="#F6BA9E"/><circle cx="130" cy="135" r="4" fill="#F4C75B"/><circle cx="146" cy="135" r="4" fill="#DDEACD"/>
+<path d="M119 181h256v118H119z" fill="#DFE5FC" stroke="#243BC4"/>
+<path d="m206 220-25 21 25 21m80-42 25 21-25 21m-30-55-19 68" stroke="#243BC4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(13 403 331)" stroke="#202320" stroke-width="2.5"><rect x="345" y="277" width="123" height="114" rx="10" fill="#202320"/><rect x="338" y="270" width="123" height="114" rx="10" fill="#DDEACD"/><path d="M338 297h123"/><path d="M356 316h31v49h-31z" fill="#F4C75B"/><path d="M399 316h44v20h-44z" fill="#F6BA9E"/><path d="M399 346h44v19h-44z" fill="#F5F2E9"/></g>
+<path d="M410 65c1 23 9 31 32 32-23 1-31 9-32 32-1-23-9-31-32-32 23-1 31-9 32-32Z" fill="#F4C75B" stroke="#202320" stroke-width="2"/>
+<path d="M124 341c1 14 6 19 20 20-14 1-19 6-20 20-1-14-6-19-20-20 14-1 19-6 20-20Z" fill="#F6BA9E" stroke="#202320" stroke-width="2"/>
+<path d="m220 326 11 49 10-13 16 15 9-10-16-15 15-11z" fill="#F4C75B" stroke="#202320" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M77 103h20m-10-10v20m384 115h20m-10-10v20M169 391h20m-10-10v20" stroke="#243BC4" stroke-width="2"/>
+</svg>
