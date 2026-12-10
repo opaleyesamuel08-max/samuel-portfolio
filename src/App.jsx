@@ -171,7 +171,8 @@ function Contact() {
           <SectionTitle number="06" label="Get in touch" title="Let’s build something together.">I’m open to frontend internships, junior developer opportunities and collaborations on useful web products.</SectionTitle>
           <div className="contact-links">
             <a className="text-link" href={profile.github}>GitHub <span aria-hidden="true">↗</span></a>
-            {profile.email && <a className="text-link" href={'mailto:' + profile.email}>Email <span aria-hidden="true">↗</span></a>}
+            {profile.email && <a className="text-link" href={'mailto:' + profile.email}>{profile.email}</a>}
+            {profile.phone && <a className="text-link" href={'tel:' + profile.phone}>{profile.phone}</a>}
             {profile.linkedin && <a className="text-link" href={profile.linkedin}>LinkedIn <span aria-hidden="true">↗</span></a>}
           </div>
         </div>

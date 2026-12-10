@@ -1,10 +1,11 @@
 export const profile = {
   name: 'Samuel Opaleye',
   github: 'https://github.com/opaleyesamuel08-max',
-  email: '',
-  linkedin: '',
+  email: 'opaleyesamuel08@gmail.com',
+  phone: '09118266256',
+  linkedin: 'https://www.linkedin.com/in/samuel-opaleye-4637013a8/',
   cv: '',
-  portrait: '',
+  portrait: 'samuel-opaleye.jpg',
   introduction: "I'm Samuel Opaleye, a frontend developer building thoughtful, functional and responsive web applications with React and JavaScript.",
 }
 
